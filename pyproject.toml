@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-learning"
+version = "0.2.0"
+description = "A practical toolkit for learning quantitative research"
+requires-python = ">=3.10"
+dependencies = ["tushare>=1.4.0", "pandas>=2.2.0", "numpy>=1.26.0", "matplotlib>=3.8.0"]
+
+[tool.setuptools.packages.find]
+include = ["quant*"]
